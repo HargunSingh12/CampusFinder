@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CampusFinder</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+<section class="chat" aria-label="Chat">
+  <header><h1>CampusFinder</h1>
+  <p>Say where you're going and what you need. I'll find a walk across the University of Windsor that fits.</p></header>
+  <div id="log" aria-live="polite">Loading the campus map…</div>
+  <div class="dock">
+    <div class="try" id="try"></div>
+    <form id="f"><input id="q" autocomplete="off" maxlength="400" aria-label="Your message" placeholder="e.g. Dillon to Odette, no stairs"><button id="go">Go</button></form>
+  </div>
+</section>
+<section class="map" id="map" aria-label="Campus map">
+  <div class="sum" id="sum"></div>
+  <div id="box"><svg id="svg" role="img" aria-label="Map of campus paths with the route highlighted"></svg>
+    <div class="zoom"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button><button id="zall">All</button></div>
+    <div class="pick" id="pick" hidden></div></div>
+  <div class="key"><span><i style="border-color:#ffce00;border-top-width:6px"></i>your route</span><span><i style="border-top-style:dashed"></i>shortest walk</span>
+  <span><i style="border-color:#ff8a75;border-top-width:5px"></i>stairs or steep</span><span><i style="border-color:#8df0ff;border-top-width:5px"></i>under cover</span><span>Map data © OpenStreetMap contributors</span></div>
+</section>
+</div>
+<script src="campusfinder.js"></script>
+</body>
+</html>
